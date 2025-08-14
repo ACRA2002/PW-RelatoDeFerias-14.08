@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Relato de Férias</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <h1>Relato de Férias</h1>
+
+  <div class="layout-flex">
+    <div class="form-container">
+      <input type="text" id="nome" placeholder="✍️ Seu nome">
+      <textarea id="relato" rows="6" placeholder="📝 Conte como foram suas férias..."></textarea>
+      <button onclick="enviarCarta()">📩 Enviar</button>
+      <button onclick="limparCampos()">🧹 Limpar</button>
+      <button onclick="editarCarta()">✏️ Editar</button>
+    </div>
+
+    <div id="carta" class="carta" style="display: none;"></div>
+
+</body>
+</html>

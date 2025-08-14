@@ -1,0 +1,100 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f1f7a6;
+    padding: 30px;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+h1 {
+    color: #536400;
+    font-size: 40px;
+    margin-bottom: 100px;
+}
+
+textarea, input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background-color: #00ad1a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e09e00;
+    transform: scale(1.05);
+}
+
+.carta {
+    background-color: #fff;
+    border: 2px dashed #f8b500;
+    padding: 25px;
+    border-radius: 12px;
+    width: 500px;
+    text-align: left;
+    font-family: 'Tangerine', serif;
+    font-size: 30px;
+    font-weight: bold;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    position: relative;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+}
+
+.assinatura {
+    margin-top: 3px;
+    text-align: right;
+    font-size: 30px;
+}
+
+.titulo-diario {
+    font-weight: bold;
+    font-size: 30px;
+    text-align: left;
+    margin-bottom: 2px;
+}
+
+.data-relato {
+    margin-top: 20px;
+    font-size: 30px;
+    color: #000000;
+    text-align: left;
+}
+
+.emoji-bottom {
+    font-size: 32px;
+    position: absolute;
+    bottom: -20px;
+    right: 20px;
+}
+
+.layout-flex {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.layout-flex .form-container {
+    background-color: #fff8e1;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    max-width: 500px;
+
+}
